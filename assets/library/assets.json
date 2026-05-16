@@ -1,0 +1,18 @@
+[
+  { "id": "apple-mascot", "type": "image", "module": "home", "role": "mascot", "title": "Apple mascot", "url": "./assets/library/images/stickers/apple-mascot.png", "tags": ["apple", "mascot"] },
+  { "id": "learning-island", "type": "image", "module": "learning", "role": "module", "title": "Learning island", "url": "./assets/library/images/stickers/learning-island.png", "tags": ["learn", "book"] },
+  { "id": "math-apples", "type": "image", "module": "learning", "role": "quiz", "title": "Math apples", "url": "./assets/library/images/stickers/math-apples.png", "tags": ["math", "apple"] },
+  { "id": "alphabet-blocks", "type": "image", "module": "learning", "role": "quiz", "title": "Alphabet blocks", "url": "./assets/library/images/stickers/alphabet-blocks.png", "tags": ["english", "letters"] },
+  { "id": "light-hero", "type": "image", "module": "hero", "role": "module", "title": "Light hero", "url": "./assets/library/images/stickers/light-hero.png", "tags": ["hero"] },
+  { "id": "brush-teeth", "type": "image", "module": "life", "role": "habit", "title": "Brush teeth", "url": "./assets/library/images/stickers/brush-teeth.png", "tags": ["brush", "tooth"] },
+  { "id": "water-cup", "type": "image", "module": "life", "role": "habit", "title": "Water cup", "url": "./assets/library/images/stickers/water-cup.png", "tags": ["water"] },
+  { "id": "toy-box", "type": "image", "module": "life", "role": "habit", "title": "Toy box", "url": "./assets/library/images/stickers/toy-box.png", "tags": ["toys"] },
+  { "id": "bedtime-story", "type": "image", "module": "life", "role": "habit", "title": "Bedtime story", "url": "./assets/library/images/stickers/bedtime-story.png", "tags": ["sleep", "story"] },
+  { "id": "growth-garden", "type": "image", "module": "garden", "role": "module", "title": "Growth garden", "url": "./assets/library/images/stickers/growth-garden.png", "tags": ["garden"] },
+  { "id": "star-badge", "type": "image", "module": "garden", "role": "reward", "title": "Star badge", "url": "./assets/library/images/stickers/star-badge.png", "tags": ["star", "badge"] },
+  { "id": "wrong-book", "type": "image", "module": "learning", "role": "wrong-book", "title": "Wrong book", "url": "./assets/library/images/stickers/wrong-book.png", "tags": ["retry"] },
+  { "id": "treasure-reward", "type": "image", "module": "garden", "role": "reward", "title": "Treasure reward", "url": "./assets/library/images/stickers/treasure-reward.png", "tags": ["reward"] },
+  { "id": "parent-journal", "type": "image", "module": "garden", "role": "journal", "title": "Parent journal", "url": "./assets/library/images/stickers/parent-journal.png", "tags": ["journal"] },
+  { "id": "happy-cloud", "type": "image", "module": "life", "role": "emotion", "title": "Happy cloud", "url": "./assets/library/images/stickers/happy-cloud.png", "tags": ["emotion"] },
+  { "id": "daily-calendar", "type": "image", "module": "life", "role": "habit", "title": "Daily calendar", "url": "./assets/library/images/stickers/daily-calendar.png", "tags": ["daily"] }
+]

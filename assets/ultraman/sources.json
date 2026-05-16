@@ -1,0 +1,110 @@
+[
+  {
+    "id": "tiga",
+    "zh": "迪迦",
+    "query": "Ultraman Tiga (character)",
+    "title": "Ultraman Tiga (character)",
+    "file": "./assets/ultraman/tiga.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Tiga_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/38/UltramanTiga.png/revision/latest/scale-to-width-down/413?cb=20220104172825"
+  },
+  {
+    "id": "dyna",
+    "zh": "戴拿",
+    "query": "Ultraman Dyna (character)",
+    "title": "Ultraman Dyna (character)",
+    "file": "./assets/ultraman/dyna.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Dyna_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/2/2f/Dyna_profile_I.png/revision/latest/scale-to-width-down/328?cb=20200428192426"
+  },
+  {
+    "id": "gaia",
+    "zh": "盖亚",
+    "query": "Ultraman Gaia (character)",
+    "title": "File:Ultraman Gaia.png",
+    "file": "./assets/ultraman/gaia.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/File:Ultraman_Gaia.png",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/65/Ultraman_Gaia.png/revision/latest?cb=20190926164202"
+  },
+  {
+    "id": "cosmos",
+    "zh": "高斯",
+    "query": "Ultraman Cosmos (character)",
+    "title": "Ultraman Cosmos (character)",
+    "file": "./assets/ultraman/cosmos.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Cosmos_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/4/41/Ultraman_Cosmos.png/revision/latest/scale-to-width-down/402?cb=20200924152156"
+  },
+  {
+    "id": "zero",
+    "zh": "赛罗",
+    "query": "Ultraman Zero",
+    "title": "Ultraman Zero",
+    "file": "./assets/ultraman/zero.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Zero",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/33/Zero_profil_I.png/revision/latest/scale-to-width-down/448?cb=20200720071455"
+  },
+  {
+    "id": "ginga",
+    "zh": "银河",
+    "query": "Ultraman Ginga (character)",
+    "title": "Ultraman Ginga (character)",
+    "file": "./assets/ultraman/ginga.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Ginga_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/c/c8/Ultraman_Ginga_full.png/revision/latest?cb=20191117225024"
+  },
+  {
+    "id": "orb",
+    "zh": "欧布",
+    "query": "Ultraman Orb (character)",
+    "title": "Ultraman Orb (character)",
+    "file": "./assets/ultraman/orb.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Orb_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/0/05/Orb_Origin.png/revision/latest/scale-to-width-down/316?cb=20180317130742"
+  },
+  {
+    "id": "geed",
+    "zh": "捷德",
+    "query": "Ultraman Geed (character)",
+    "title": "Ultraman Geed (character)",
+    "file": "./assets/ultraman/geed.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Geed_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/39/Img_top_chara_02.png/revision/latest/scale-to-width-down/370?cb=20191217013637"
+  },
+  {
+    "id": "taiga",
+    "zh": "泰迦",
+    "query": "Ultraman Taiga (character)",
+    "title": "Ultraman Taiga (character)",
+    "file": "./assets/ultraman/taiga.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Taiga_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/69/Ultraman_Taiga_Info.png/revision/latest/scale-to-width-down/360?cb=20191127232010"
+  },
+  {
+    "id": "z",
+    "zh": "泽塔",
+    "query": "Ultraman Z (character)",
+    "title": "Ultraman Z (character)",
+    "file": "./assets/ultraman/z.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Z_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/6f/Zetto2render.png/revision/latest/scale-to-width-down/354?cb=20200424165828"
+  },
+  {
+    "id": "trigger",
+    "zh": "特利迦",
+    "query": "Ultraman Trigger (character)",
+    "title": "Ultraman Trigger",
+    "file": "./assets/ultraman/trigger.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Trigger",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/0/0e/Trigger_Full.png/revision/latest/scale-to-width-down/387?cb=20210721014344"
+  },
+  {
+    "id": "decker",
+    "zh": "德凯",
+    "query": "Ultraman Decker (character)",
+    "title": "Ultraman Decker (character)",
+    "file": "./assets/ultraman/decker.png",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Decker_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/69/DeckerRender.png/revision/latest/scale-to-width-down/547?cb=20220331065836"
+  }
+]

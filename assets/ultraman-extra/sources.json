@@ -1,0 +1,322 @@
+[
+  {
+    "id": "nice",
+    "zh": "纳伊斯",
+    "fullName": "纳伊斯奥特曼",
+    "en": "Ultraman Nice",
+    "file": "./assets/ultraman-extra/nice.png",
+    "title": "Ultraman Nice (infomercials)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Nice_(infomercials)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/d/d0/Ultrmn_Nic_ttl_crd.jpg/revision/latest?cb=20190910221126"
+  },
+  {
+    "id": "neos",
+    "zh": "奈欧斯",
+    "fullName": "奈欧斯奥特曼",
+    "en": "Ultraman Neos",
+    "file": "./assets/ultraman-extra/neos.png",
+    "title": "Ultraman Neos (series)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Neos_(series)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/a/a4/Ultraman_Neos_Tittle_crd.jpg/revision/latest/scale-to-width-down/900?cb=20251213125333"
+  },
+  {
+    "id": "seven-21",
+    "zh": "赛文21",
+    "fullName": "赛文21奥特曼",
+    "en": "Ultraseven 21",
+    "file": "./assets/ultraman-extra/seven-21.png",
+    "title": "Ultraseven 21",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraseven_21",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/f/fb/721.png/revision/latest?cb=20191225215537"
+  },
+  {
+    "id": "cosmos",
+    "zh": "高斯",
+    "fullName": "高斯奥特曼",
+    "en": "Ultraman Cosmos",
+    "file": "./assets/ultraman-extra/cosmos.png",
+    "title": "Ultraman Cosmos (series)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Cosmos_(series)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/a/a5/Ucsmos_ttl.JPG/revision/latest?cb=20200403211129"
+  },
+  {
+    "id": "justice",
+    "zh": "杰斯提斯",
+    "fullName": "杰斯提斯奥特曼",
+    "en": "Ultraman Justice",
+    "file": "./assets/ultraman-extra/justice.png",
+    "title": "Ultraman Justice/Gallery",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Justice%2FGallery",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/b/b7/Justice_first_appearance.png/revision/latest?cb=20170207225513"
+  },
+  {
+    "id": "legend",
+    "zh": "雷杰多",
+    "fullName": "雷杰多奥特曼",
+    "en": "Ultraman Legend",
+    "file": "./assets/ultraman-extra/legend.png",
+    "title": "New Century Ultraman Legend",
+    "sourcePage": "https://ultra.fandom.com/wiki/New_Century_Ultraman_Legend",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/66/Ultraman_Densetsu_tiltle.jpg/revision/latest?cb=20210225164637"
+  },
+  {
+    "id": "nexus",
+    "zh": "奈克赛斯",
+    "fullName": "奈克赛斯奥特曼",
+    "en": "Ultraman Nexus",
+    "file": "./assets/ultraman-extra/nexus.png",
+    "title": "Ultraman Nexus (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Nexus_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/c/c8/Ultraman_Nexus.png/revision/latest/scale-to-width-down/351?cb=20191226050428"
+  },
+  {
+    "id": "max",
+    "zh": "麦克斯",
+    "fullName": "麦克斯奥特曼",
+    "en": "Ultraman Max",
+    "file": "./assets/ultraman-extra/max.png",
+    "title": "Ultraman Max (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Max_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/38/Max_Info.png/revision/latest/scale-to-width-down/289?cb=20191223224355"
+  },
+  {
+    "id": "xenon",
+    "zh": "杰诺",
+    "fullName": "杰诺奥特曼",
+    "en": "Ultraman Xenon",
+    "file": "./assets/ultraman-extra/xenon.png",
+    "title": "Ultraman Xenon",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Xenon",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/f/ff/Ultraman_Xenon_info.png/revision/latest?cb=20191226050816"
+  },
+  {
+    "id": "mebius",
+    "zh": "梦比优斯",
+    "fullName": "梦比优斯奥特曼",
+    "en": "Ultraman Mebius",
+    "file": "./assets/ultraman-extra/mebius.png",
+    "title": "Ultraman Mebius (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Mebius_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/5/5e/Mebius_Info.png/revision/latest?cb=20191117031627"
+  },
+  {
+    "id": "hikari",
+    "zh": "希卡利",
+    "fullName": "希卡利奥特曼",
+    "en": "Ultraman Hikari",
+    "file": "./assets/ultraman-extra/hikari.png",
+    "title": "Ultraman Hikari",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Hikari",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/0/0e/Hikari_Info.png/revision/latest?cb=20191226051216"
+  },
+  {
+    "id": "zero",
+    "zh": "赛罗",
+    "fullName": "赛罗奥特曼",
+    "en": "Ultraman Zero",
+    "file": "./assets/ultraman-extra/zero.png",
+    "title": "Ultraman Zero",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Zero",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/33/Zero_profil_I.png/revision/latest/scale-to-width-down/448?cb=20200720071455"
+  },
+  {
+    "id": "saga",
+    "zh": "赛迦",
+    "fullName": "赛迦奥特曼",
+    "en": "Ultraman Saga",
+    "file": "./assets/ultraman-extra/saga.png",
+    "title": "Ultraman Saga (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Saga_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/2/24/Ultraman_Saga1.png/revision/latest/scale-to-width-down/471?cb=20191226051734"
+  },
+  {
+    "id": "ginga",
+    "zh": "银河",
+    "fullName": "银河奥特曼",
+    "en": "Ultraman Ginga",
+    "file": "./assets/ultraman-extra/ginga.png",
+    "title": "Ultraman Ginga (series)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Ginga_(series)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/d/df/Ultraman_Ginga_ttl_Card.png/revision/latest/scale-to-width-down/900?cb=20260412150511"
+  },
+  {
+    "id": "victory",
+    "zh": "维克特利",
+    "fullName": "维克特利奥特曼",
+    "en": "Ultraman Victory",
+    "file": "./assets/ultraman-extra/victory.png",
+    "title": "Ultra Fight Victory",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultra_Fight_Victory",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/3b/Ultra_Fight_Victory_Title_Card.jpg/revision/latest/scale-to-width-down/900?cb=20251214064653"
+  },
+  {
+    "id": "ribut",
+    "zh": "利布特",
+    "fullName": "利布特奥特曼",
+    "en": "Ultraman Ribut",
+    "file": "./assets/ultraman-extra/ribut.png",
+    "title": "Ultraman Ribut",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Ribut",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/62/UltramanRibutInfobox.png/revision/latest/scale-to-width-down/435?cb=20190925151923"
+  },
+  {
+    "id": "x",
+    "zh": "艾克斯",
+    "fullName": "艾克斯奥特曼",
+    "en": "Ultraman X",
+    "file": "./assets/ultraman-extra/x.png",
+    "title": "Ultraman X (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_X_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/f/f0/Ultraman_X.png/revision/latest?cb=20230731220619"
+  },
+  {
+    "id": "orb",
+    "zh": "欧布",
+    "fullName": "欧布奥特曼",
+    "en": "Ultraman Orb",
+    "file": "./assets/ultraman-extra/orb.png",
+    "title": "Ultraman Orb (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Orb_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/0/05/Orb_Origin.png/revision/latest/scale-to-width-down/316?cb=20180317130742"
+  },
+  {
+    "id": "ceed",
+    "zh": "捷德",
+    "fullName": "捷德奥特曼",
+    "en": "Ultraman Geed",
+    "file": "./assets/ultraman-extra/ceed.png",
+    "title": "Ultraman Geed (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Geed_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/3/39/Img_top_chara_02.png/revision/latest/scale-to-width-down/370?cb=20191217013637"
+  },
+  {
+    "id": "rosso",
+    "zh": "罗索",
+    "fullName": "罗索奥特曼",
+    "en": "Ultraman Rosso",
+    "file": "./assets/ultraman-extra/rosso.png",
+    "title": "Ultraman Rosso",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Rosso",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/7/70/Ultraman_Rosso.png/revision/latest/scale-to-width-down/385?cb=20180719120238"
+  },
+  {
+    "id": "blu",
+    "zh": "布鲁",
+    "fullName": "布鲁奥特曼",
+    "en": "Ultraman Blu",
+    "file": "./assets/ultraman-extra/blu.png",
+    "title": "Ultraman Blu",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Blu",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/d/df/Ultraman_Blu.png/revision/latest/scale-to-width-down/350?cb=20180531192204"
+  },
+  {
+    "id": "ruebe",
+    "zh": "罗布",
+    "fullName": "罗布奥特曼",
+    "en": "Ultraman Ruebe",
+    "file": "./assets/ultraman-extra/ruebe.png",
+    "title": "Ultraman Ruebe",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Ruebe",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/f/fc/Ultramah_ruebe_render_by_zer0stylinx-dcom9ov.png/revision/latest/scale-to-width-down/377?cb=20230731231848"
+  },
+  {
+    "id": "grigio",
+    "zh": "格丽乔",
+    "fullName": "格丽乔奥特曼",
+    "en": "Ultraman Grigio",
+    "file": "./assets/ultraman-extra/grigio.png",
+    "title": "Ultrawoman Grigio Darkness",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultrawoman_Grigio_Darkness",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/6e/Ultrawoman_Grigio_Darkness_render.png/revision/latest/scale-to-width-down/376?cb=20220115073952"
+  },
+  {
+    "id": "groob",
+    "zh": "格罗布",
+    "fullName": "格罗布奥特曼",
+    "en": "Ultraman Groob",
+    "file": "./assets/ultraman-extra/groob.png",
+    "title": "Ultraman Gruebe",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Gruebe",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/f/f6/Img_top_chara_08.png/revision/latest/scale-to-width-down/343?cb=20200426181206"
+  },
+  {
+    "id": "treguar",
+    "zh": "托雷基亚",
+    "fullName": "托雷基亚奥特曼",
+    "en": "Ultraman Tregear",
+    "file": "./assets/ultraman-extra/treguar.png",
+    "title": "Ultraman Tregear",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Tregear",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/9/91/TregearTaigaSeries.png/revision/latest?cb=20230801014856"
+  },
+  {
+    "id": "seven-x",
+    "zh": "赛文X",
+    "fullName": "赛文X奥特曼",
+    "en": "Ultraseven X",
+    "file": "./assets/ultraman-extra/seven-x.png",
+    "title": "Ultraseven X (novel)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraseven_X_(novel)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/d/d3/Seven_X_obi.jpg/revision/latest/scale-to-width-down/601?cb=20210420031629"
+  },
+  {
+    "id": "belial",
+    "zh": "贝利亚",
+    "fullName": "贝利亚奥特曼",
+    "en": "Ultraman Belial",
+    "file": "./assets/ultraman-extra/belial.png",
+    "title": "Ultraman Belial",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Belial",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/2/2c/Ultraman_Belial_infobox.png/revision/latest/scale-to-width-down/530?cb=20200104204021"
+  },
+  {
+    "id": "z",
+    "zh": "泽塔",
+    "fullName": "泽塔奥特曼",
+    "en": "Ultraman Z",
+    "file": "./assets/ultraman-extra/z.png",
+    "title": "Ultraman Z (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Z_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/6/6f/Zetto2render.png/revision/latest/scale-to-width-down/354?cb=20200424165828"
+  },
+  {
+    "id": "glitter-tiga",
+    "zh": "闪耀迪迦",
+    "fullName": "闪耀迪迦",
+    "en": "Glitter Tiga",
+    "file": "./assets/ultraman-extra/glitter-tiga.png",
+    "title": "Ultraman Tiga (Superior Universe)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Tiga_(Superior_Universe)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/4/4b/Ultraman_Tiga_2008.png/revision/latest?cb=20200817184700"
+  },
+  {
+    "id": "dark-ultraman",
+    "zh": "黑暗初代",
+    "fullName": "黑暗初代",
+    "en": "Dark Ultraman",
+    "file": "./assets/ultraman-extra/dark-ultraman.png",
+    "title": "Ultraman Zero Darkness",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Zero_Darkness",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/e/e2/ZeroDarkness.png/revision/latest/scale-to-width-down/462?cb=20200528191517"
+  },
+  {
+    "id": "dark-ultraman-x",
+    "zh": "黑暗艾克斯",
+    "fullName": "黑暗艾克斯",
+    "en": "Dark Ultraman X",
+    "file": "./assets/ultraman-extra/dark-ultraman-x.png",
+    "title": "Ultraman X (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_X_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/f/f0/Ultraman_X.png/revision/latest?cb=20230731220619"
+  },
+  {
+    "id": "ginga-victory",
+    "zh": "银河维克特利",
+    "fullName": "银河维克特利奥特曼",
+    "en": "Ultraman Ginga Victory",
+    "file": "./assets/ultraman-extra/ginga-victory.png",
+    "title": "Ultraman Ginga (character)",
+    "sourcePage": "https://ultra.fandom.com/wiki/Ultraman_Ginga_(character)",
+    "sourceImage": "https://static.wikia.nocookie.net/ultra/images/c/c8/Ultraman_Ginga_full.png/revision/latest?cb=20191117225024"
+  }
+]

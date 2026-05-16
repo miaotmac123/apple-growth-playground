@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="太阳英雄">
+  <rect width="240" height="240" rx="44" fill="#fffbea"/>
+  <circle cx="120" cy="116" r="82" fill="#ffd166"/>
+  <path d="M120 12l12 34 35-13-15 34 33 15-35 10 11 35-31-19-24 28-3-37-37-2 27-25-22-30 36 8z" fill="#f59e0b" opacity=".9"/>
+  <path d="M76 102c7-41 81-41 88 0v54c0 27-19 49-44 49s-44-22-44-49z" fill="#ef4444"/>
+  <path d="M93 104c5-24 49-24 54 0l-16 17h-22z" fill="#fff7ed"/>
+  <path d="M92 132h56v27c0 16-13 30-28 30s-28-14-28-30z" fill="#fef3c7"/>
+  <circle cx="108" cy="138" r="7" fill="#172033"/>
+  <circle cx="132" cy="138" r="7" fill="#172033"/>
+  <path d="M106 162c9 8 19 8 28 0" fill="none" stroke="#172033" stroke-width="6" stroke-linecap="round"/>
+</svg>

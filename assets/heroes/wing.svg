@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="飞翼英雄">
+  <rect width="240" height="240" rx="44" fill="#fff7ed"/>
+  <path d="M86 106c-24-4-45-21-58-45 33-2 61 8 82 31z" fill="#fb7185"/>
+  <path d="M154 106c24-4 45-21 58-45-33-2-61 8-82 31z" fill="#fb7185"/>
+  <path d="M72 113c0-42 22-75 48-75s48 33 48 75v40c0 31-22 56-48 56s-48-25-48-56z" fill="#f97316"/>
+  <path d="M89 106c6-30 56-30 62 0l-18 18h-26z" fill="#ffffff"/>
+  <path d="M90 135h60v25c0 17-14 31-30 31s-30-14-30-31z" fill="#fed7aa"/>
+  <circle cx="108" cy="140" r="7" fill="#172033"/>
+  <circle cx="132" cy="140" r="7" fill="#172033"/>
+  <path d="M120 23l9 25h26l-21 15 8 25-22-15-22 15 8-25-21-15h26z" fill="#ffd166"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="闪光英雄">
+  <rect width="240" height="240" rx="44" fill="#e8f7ff"/>
+  <circle cx="120" cy="112" r="74" fill="#ffffff"/>
+  <path d="M120 21l18 45 48-6-30 38 30 38-48-6-18 45-18-45-48 6 30-38-30-38 48 6z" fill="#ffd166"/>
+  <path d="M72 102c8-48 88-48 96 0v55c0 28-21 51-48 51s-48-23-48-51z" fill="#f04f5f"/>
+  <path d="M87 103c5-28 61-28 66 0l-20 16h-26z" fill="#f6fbff"/>
+  <path d="M88 133h64v30c0 18-14 33-32 33s-32-15-32-33z" fill="#3b82f6"/>
+  <circle cx="101" cy="130" r="8" fill="#172033"/>
+  <circle cx="139" cy="130" r="8" fill="#172033"/>
+  <path d="M104 160c10 9 22 9 32 0" fill="none" stroke="#172033" stroke-width="7" stroke-linecap="round"/>
+</svg>

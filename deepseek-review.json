@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "model": "deepseek-v4-flash",
+  "usage": {
+    "prompt_tokens": 3557,
+    "completion_tokens": 1087,
+    "total_tokens": 4644,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 800
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3557
+  },
+  "content": "{\n  \"issues\": [\n    \"Image paths are relative; may break if assets not in same directory.\",\n    \"Random hero selection can repeat same hero multiple rounds; toddlers may get confused or bored.\",\n    \"SpeechSynthesis may not be supported or may fail offline; no fallback feedback.\",\n    \"Sparkle positioning uses vw/vh which can place sparkles off-screen on small devices.\",\n    \"Reward overlay uses backdrop-filter: blur(6px); not widely supported on older mobile browsers.\",\n    \"No preloading of images; first load may show blank cards.\",\n    \"Album toggle is hidden by default but clickable area may be small for toddlers.\"\n  ],\n  \"improvements\": [\n    \"Preload hero images using `<link rel='preload'>` or JS Image objects.\",\n    \"Shuffle all 5 heroes to appear once per round instead of random.\",\n    \"Add a simple beep/haptic feedback for wrong answer in addition to wiggle.\",\n    \"Replace sparkle positioning with fixed coordinates relative to viewport center.\",\n    \"Provide a non-speech visual confirmation (e.g., checkmark) for correct answer.\",\n    \"Add a loading indicator for images to avoid broken UI.\",\n    \"Increase album toggle size and add a prominent label.\"\n  ],\n  \"verdict\": \"functional with minor issues; suitable for toddlers but needs polish for reliability and offline use\"\n}"
+}

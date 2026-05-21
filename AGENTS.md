@@ -15,6 +15,13 @@ Apple 成长乐园 is a local-first browser game collection for a 3-year-old chi
 - Wrong answers should be gentle: no punishment, no harsh sounds, no blocking.
 - Persist lightweight progress in `localStorage`.
 
+## User Preferences
+
+- The user prefers low-token execution for routine git work.
+- For commit/push requests, avoid dumping full diffs unless needed for safety.
+- Keep progress messages brief; report the final commit hash, branch, and push result.
+- It is okay to run concise checks such as `git status --short`, syntax checks, and `git log -1 --oneline`.
+
 ## Main Files
 
 - `index.html`: root shell, toast, reward modal, script/style includes.

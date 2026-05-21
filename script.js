@@ -74,6 +74,18 @@ const habits = [
   { id: "fruit", title: "吃水果", speak: "Apple 今天吃水果了吗？", image: assets.appleMascot, color: "#22c55e" },
 ];
 
+const matchItems = [
+  { id: "apple", name: "Apple", image: assets.appleMascot },
+  { id: "math-apples", name: "苹果数字", image: assets.mathApples },
+  { id: "blocks", name: "字母积木", image: assets.alphabetBlocks },
+  { id: "brush", name: "牙刷", image: assets.brushTeeth },
+  { id: "water", name: "水杯", image: assets.waterCup },
+  { id: "toy-box", name: "玩具箱", image: assets.toyBox },
+  { id: "story", name: "故事书", image: assets.bedtimeStory },
+  { id: "light-hero", name: "光之英雄", image: assets.lightHero },
+  ...heroes.slice(0, 10).map((hero) => ({ id: `hero-${hero.id}`, name: hero.name, image: hero.images[0] })),
+];
+
 const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const app = document.querySelector("#app");
 const toast = document.querySelector("#toast");
@@ -271,7 +283,7 @@ function renderLearning() {
       <div class="toolbar">
         ${iconButton("回首页", "←", "home")}
         <div class="tabs">
-          ${["math", "english", "wrong"]
+          ${["match", "math", "english", "wrong"]
             .map(
               (tab) =>
                 `<button class="tab-button ${learningTab === tab ? "active" : ""}" type="button" data-learning-tab="${tab}">${tabName(tab)}</button>`,
@@ -285,11 +297,24 @@ function renderLearning() {
 }
 
 function tabName(tab) {
-  return { math: "数学", english: "字母", wrong: "错题" }[tab];
+  return { match: "找一样", math: "数学", english: "字母", wrong: "错题" }[tab];
 }
 
 function renderLearningTab() {
   if (learningTab === "wrong") return renderWrongBook();
+  if (learningTab === "match") {
+    return `
+      <div class="section-head">
+        <div>
+          <h2>找一样</h2>
+          <p>看上面的大图片，Apple 点出一模一样的那个。</p>
+        </div>
+        <img class="section-sticker" src="${assets.appleMascot}" alt="" />
+        <button class="primary-button" type="button" data-start-quiz="match">开始</button>
+      </div>
+      ${renderSettings()}
+    `;
+  }
   const isMath = learningTab === "math";
   return `
     <div class="section-head">
@@ -470,6 +495,7 @@ function startQuiz(type) {
 
 function buildQuestions(type) {
   const count = state.settings.rounds;
+  if (type === "match") return buildMatchQuestions(count);
   if (type === "math") return Array.from({ length: count }, buildMathQuestion);
   if (type === "english") return Array.from({ length: count }, buildEnglishQuestion);
   if (type === "hero") return buildHeroQuestions(count);
@@ -494,6 +520,29 @@ function buildMathQuestion() {
     answerLabel: String(answer),
     choices: choices.map((num) => ({ id: String(num), label: String(num), kind: "number" })),
   };
+}
+
+function buildMatchQuestions(count) {
+  return shuffle(matchItems)
+    .slice(0, count)
+    .map((item) => {
+      const options = shuffle([item, ...shuffle(matchItems.filter((value) => value.id !== item.id)).slice(0, 2)]);
+      return {
+        id: `match-${item.id}-${Date.now()}-${Math.random()}`,
+        type: "match",
+        prompt: "找一样",
+        speak: "找一找，一样的是哪一个？",
+        answerId: item.id,
+        answerLabel: item.name,
+        targetImage: item.image,
+        choices: options.map((value) => ({
+          id: value.id,
+          label: value.name,
+          image: value.image,
+          kind: "image",
+        })),
+      };
+    });
 }
 
 function nearbyNumbers(answer) {
@@ -573,7 +622,11 @@ function renderQuiz() {
         ${iconButton("再听一次", "🔊", "repeat-question")}
       </div>
       <div class="prompt-card">
-        <div class="prompt-main">${question.type === "hero" ? "?" : question.prompt}</div>
+        ${
+          question.targetImage
+            ? `<img class="target-image" src="${question.targetImage}" alt="${question.answerLabel}" />`
+            : `<div class="prompt-main">${question.type === "hero" ? "?" : question.prompt}</div>`
+        }
         <div class="prompt-sub">${question.type === "hero" ? `找一找：${question.prompt}` : "Apple 选一个答案"}</div>
       </div>
       <div class="choice-grid ${isImageQuiz ? "three" : ""}">
@@ -714,6 +767,10 @@ function burstSparkles() {
 }
 
 function preloadImages() {
+  matchItems.forEach((item) => {
+    const img = new Image();
+    img.src = item.image;
+  });
   heroes.forEach((hero) => {
     hero.images.forEach((src) => {
       const img = new Image();

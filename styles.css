@@ -360,6 +360,18 @@ button {
   line-height: 1.05;
 }
 
+.target-image {
+  width: min(58vw, 240px);
+  height: min(44vw, 190px);
+  object-fit: contain;
+  border-radius: 26px;
+  padding: 10px;
+  background:
+    radial-gradient(circle at 28% 18%, rgba(255, 209, 102, 0.36), transparent 28%),
+    rgba(255, 253, 248, 0.92);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
 .prompt-sub {
   color: var(--muted);
   font-size: clamp(16px, 4.5vw, 24px);

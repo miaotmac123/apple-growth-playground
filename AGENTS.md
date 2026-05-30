@@ -1,101 +1,174 @@
 # AGENTS.md
 
-This file is for future coding agents working on this repo. Keep it current when project behavior, structure, or constraints change.
+This file is for future coding agents working on this repo. Read it before making product or code changes, and keep it current when behavior, structure, or strategy changes.
 
 ## Project Summary
 
-Apple 成长乐园 is a local-first browser game collection for a 3-year-old child. It uses large images, speech prompts, short sessions, stars, badges, and gentle feedback. The app is intentionally simple: plain HTML, CSS, and JavaScript with no build tool and no runtime dependencies.
+Apple Growth Playground (`Apple 成长乐园`) is a local-first, child-friendly learning website for Zhang Baoqi (`张宝琦`, nickname `Apple`, age 3). The project started as an Ultraman recognition game and is evolving into a long-lived growth product with learning, play, habits, rewards, and later a RAZ reading system.
+
+The current app is intentionally simple:
+
+- Plain `HTML + CSS + JavaScript`
+- No build tool
+- No framework runtime
+- Local browser storage only
+- Static-host friendly
+
+## Product Direction
+
+The long-term product is a family-owned growth website with these pillars:
+
+- Learning: matching, arithmetic, alphabet, later RAZ reading and leveled English
+- Entertainment: Ultraman recognition and collectible character experiences
+- Life habits: daily routines like brushing teeth, drinking water, bedtime story
+- Growth system: stars, badges, streaks, history, and emotionally warm feedback
+
+Near-term strategy:
+
+1. Keep the current app stable and playable as a static site
+2. Improve the documentation and content system
+3. Introduce a real RAZ local content library and check-in workflow
+4. Expand toward a parent-manageable learning product
 
 ## Hard Constraints
 
-- Do not introduce a build system unless the user explicitly asks.
-- Keep the app runnable by opening `index.html` directly.
-- Prefer large touch targets, image-first interactions, and short rounds.
-- Avoid text-heavy instructions inside the UI.
-- Wrong answers should be gentle: no punishment, no harsh sounds, no blocking.
-- Persist lightweight progress in `localStorage`.
+- Do not introduce a build system unless the user explicitly asks
+- Keep the app runnable through static hosting
+- Prefer large touch targets and image-first interaction
+- Avoid text-heavy UI for the child-facing experience
+- Wrong answers should stay gentle and non-punitive
+- Persist lightweight state in `localStorage`
+- Prefer incremental changes over architecture rewrites
 
 ## User Preferences
 
-- The user prefers low-token execution for routine git work.
-- For commit/push requests, avoid dumping full diffs unless needed for safety.
-- Keep progress messages brief; report the final commit hash, branch, and push result.
-- It is okay to run concise checks such as `git status --short`, syntax checks, and `git log -1 --oneline`.
+- The user is highly sensitive to token usage
+- Keep exploration tight and avoid redundant reads or repeated explanations
+- For git and routine workflow tasks, prefer concise status reporting
+- When possible, shape the repo so future models can understand it from docs first
+- If DeepSeek quality is weak for core implementation, prefer GPT-5 level reasoning and code quality
 
-## Main Files
+## Current App Structure
 
-- `index.html`: root shell, toast, reward modal, script/style includes.
-- `styles.css`: all styling and responsive layout.
-- `script.js`: app state, routes, quiz builders, render functions, speech, rewards, event delegation.
-- `assets/library/`: general child-friendly sticker assets.
-- `assets/ultraman/` and `assets/ultraman-extra/`: hero images.
-- `README.md`: user-facing project overview.
+Main runtime files:
 
-## Current App Model
+- `index.html`: root shell, toast, reward modal, script/style includes
+- `styles.css`: all layout, typography, responsive rules, and component styling
+- `script.js`: app state, routing, quizzes, rendering, rewards, speech, local persistence
+
+Important asset groups:
+
+- `assets/library/`: general sticker assets for learning, life, and rewards
+- `assets/ultraman/`: base Ultraman image set
+- `assets/ultraman-extra/`: expanded Ultraman image set
+- `assets/audio/heroes/`: pre-generated local hero-name audio previews
+
+Utility scripts:
+
+- `scripts/download-ultraman-assets.mjs`
+- `scripts/download-extra-ultraman-assets.mjs`
+- `scripts/deepseek-map-ultraman.mjs`
+- `scripts/deepseek-review.mjs`
+
+Legacy snapshot files:
+
+- `index.legacy.html`
+- `styles.legacy.css`
+- `script.legacy.js`
+
+## Current Runtime Model
 
 `script.js` renders everything into `#app`.
 
-Important globals:
+Key globals:
 
-- `profile`: child profile labels.
-- `STORAGE_KEY`: localStorage key, currently `apple-growth-v1`.
-- `assets`: named image paths.
-- `heroes`: Ultraman quiz/image album data.
-- `habits`: life task data.
-- `matchItems`: image-matching game item pool.
-- `modules`: home module cards.
-- `state`: loaded from localStorage.
-- `route`: current top-level route.
-- `learningTab`: current learning tab.
-- `quiz`: active quiz session, or `null`.
+- `profile`: child profile labels
+- `STORAGE_KEY`: localStorage key, currently `apple-growth-v1`
+- `assets`: named image paths
+- `heroes`: Ultraman data with image arrays and local audio previews
+- `habits`: daily habit task data
+- `matchItems`: image matching pool
+- `modules`: home module cards
+- `state`: persisted local app state
+- `route`: current top-level view
+- `learningTab`: current tab inside learning
+- `quiz`: active quiz session or `null`
 
-Quiz flow:
+Supported quiz types today:
 
-1. `startQuiz(type)`
-2. `buildQuestions(type)`
-3. `renderQuiz()`
-4. `answerQuestion(answerId, button)`
-5. `nextQuizStep()` or `finishQuiz()`
+- `match`
+- `math`
+- `english`
+- `hero`
+- `wrong`
 
-Supported quiz types:
+Current top-level modules today:
 
-- `match`: find the same image.
-- `math`: simple 10-and-under arithmetic.
-- `english`: letter listening.
-- `hero`: Ultraman image recognition.
-- `wrong`: review math/English wrong answers.
+- Home
+- Learning
+- Hero
+- Life
+- Garden
 
-## How To Add A Small Game
+## Planned Major Capability
 
-Prefer adding a new quiz type before creating a separate engine.
+The next major product feature is a `RAZ` subsystem inside Learning:
 
-Typical steps:
+- Full local RAZ content library
+- Level-based book catalog
+- Covers and audio
+- Daily assignment/check-in flow
+- Reading progress per book
+- Parent-visible settings and progress
 
-1. Add a data pool near `matchItems`, `habits`, or `heroes`.
-2. Add a builder like `buildColorQuestions(count)`.
-3. Add the type to `buildQuestions(type)`.
-4. Reuse `renderQuiz()` if possible. Add only small optional fields such as `targetImage`.
-5. Add an entry in `renderLearningTab()` or another module hub.
-6. Add minimal CSS only for new visual states.
-7. Update `README.md` and this file.
+This should be implemented as a local content and manifest system, not as a hardcoded front-end list.
 
-## 3-Year-Old UX Notes
+## Documentation Contract
 
-- Default to 3 choices for image games.
-- Keep sessions short: 5 questions is the safest default.
-- Use speech prompts through `say()` / `sayLater()`.
-- Prefer recognisable pictures over abstract icons.
-- Use immediate visual feedback for correct answers.
-- Avoid requiring drag, long press, keyboard input, or precise reading.
+Before making large changes, keep these docs aligned:
+
+- `README.md`: user-facing overview and setup
+- `BUSINESS_PLAN.md`: market/product/business framing
+- `docs/PRODUCT_BRIEF.md`: product scope, audience, feature model
+- `docs/ROADMAP.md`: milestone sequence and what is next
+- `AGENTS.md`: coding-agent context and repo constraints
+
+If you add a meaningful product subsystem, update at least:
+
+1. `README.md`
+2. `AGENTS.md`
+3. One product-facing doc under `docs/`
+
+## Coding Guidance
+
+- Prefer extending current single-file patterns before inventing abstractions
+- Reuse current reward, toast, and local-storage patterns where sensible
+- Keep child-facing interactions visual and short-session oriented
+- For new learning systems, separate content data from rendering logic when possible
+- If a feature introduces a real content library, prefer JSON manifests over hardcoding arrays in `script.js`
+
+## UX Notes For This Product
+
+- Default to 3 choices for image games
+- Default to short rounds, currently 5 is the safest baseline
+- Speech and audio should support low-reading users
+- The child should be able to play without reading interface text
+- Parent controls should stay light and hidden from the main child flow
 
 ## Verification
 
-For simple changes:
-
-- Open `index.html` in a browser.
-- Check mobile-width layout.
-- Start the changed quiz type.
-- Verify correct answer advances and wrong answer stays gentle.
-- Check the console for errors.
-
 There is no automated test suite yet.
+
+For frontend changes:
+
+- Open the site in a browser
+- Check desktop and mobile-width layout
+- Verify the changed module flow end to end
+- Confirm localStorage-backed progress survives refresh
+- Check console for runtime errors
+
+For content-manifest work:
+
+- Confirm generated manifest paths resolve correctly
+- Confirm missing assets are handled gracefully
+- Confirm child-facing UI does not show incomplete items by default

@@ -56,7 +56,7 @@ const heroes = [
   ["glitter-tiga", "闪耀迪迦", ["./assets/ultraman-extra/glitter-tiga.png"]],
   ["dark-ultraman", "黑暗初代", ["./assets/ultraman-extra/dark-ultraman.png"]],
   ["ginga-victory", "银河维克特利", ["./assets/ultraman-extra/ginga-victory.png"]],
-].map(([id, name, images]) => ({ id, name, images, phrase: `谁是${name}？` }));
+].map(([id, name, images]) => ({ id, name, images, audio: `./assets/audio/heroes/${id}.m4a`, phrase: `谁是${name}？` }));
 
 const modules = [
   { id: "learn", title: "学习岛", subtitle: "数字、字母、错题", image: assets.learningIsland, color: "#3b82f6" },
@@ -100,6 +100,9 @@ let learningTab = "math";
 let quiz = null;
 let rewardTimer = null;
 let speakTimer = null;
+let lastPreviewName = "";
+let currentPreviewAudio = null;
+const heroAudioCache = new Map();
 
 const state = loadState();
 
@@ -159,6 +162,33 @@ function sayLater(text, delay = 220) {
   speakTimer = setTimeout(() => say(text), delay);
 }
 
+function stopPreviewAudio() {
+  if (!currentPreviewAudio) return;
+  currentPreviewAudio.pause();
+  currentPreviewAudio.currentTime = 0;
+  currentPreviewAudio = null;
+}
+
+function playHeroPreview(heroId) {
+  const hero = heroes.find((item) => item.id === heroId);
+  if (!hero || !state.settings.sound) return;
+
+  clearTimeout(speakTimer);
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  stopPreviewAudio();
+
+  let audio = heroAudioCache.get(heroId);
+  if (!audio) {
+    audio = new Audio(hero.audio);
+    audio.preload = "auto";
+    heroAudioCache.set(heroId, audio);
+  }
+
+  audio.currentTime = 0;
+  currentPreviewAudio = audio;
+  audio.play().catch(() => say(hero.name));
+}
+
 function showToast(message) {
   toast.textContent = message;
   toast.hidden = false;
@@ -176,6 +206,28 @@ function render() {
     ${renderHeader()}
     <div class="view-stack">${renderRoute()}</div>
   `;
+  bindAlbumPreviewAudio();
+}
+
+function bindAlbumPreviewAudio() {
+  const cards = app.querySelectorAll(".album-card[data-say]");
+  cards.forEach((card) => {
+    const speakName = () => {
+      const heroId = card.dataset.heroId;
+      if (!heroId || heroId === lastPreviewName) return;
+      lastPreviewName = heroId;
+      playHeroPreview(heroId);
+    };
+
+    card.addEventListener("mouseenter", speakName);
+    card.addEventListener("focus", speakName);
+    card.addEventListener("mouseleave", () => {
+      if (card.dataset.heroId === lastPreviewName) lastPreviewName = "";
+    });
+    card.addEventListener("blur", () => {
+      if (card.dataset.heroId === lastPreviewName) lastPreviewName = "";
+    });
+  });
 }
 
 function renderHeader() {
@@ -379,14 +431,14 @@ function renderHeroHub() {
       <div class="section-head">
         <div>
           <h2>奥特曼图鉴</h2>
-          <p>${heroes.length} 位角色，点图片可以听名字。</p>
+          <p>${heroes.length} 位角色，鼠标移过去就会读名字。</p>
         </div>
       </div>
       <div class="album-grid">
         ${heroes
           .map(
             (hero) => `
-              <button class="album-card" type="button" aria-label="${hero.name}" data-say="${hero.name}">
+              <button class="album-card" type="button" aria-label="${hero.name}" data-say="${hero.name}" data-hero-id="${hero.id}">
                 <img src="${hero.images[0]}" alt="${hero.name}" />
               </button>
             `,
@@ -776,6 +828,9 @@ function preloadImages() {
       const img = new Image();
       img.src = src;
     });
+    const audio = new Audio(hero.audio);
+    audio.preload = "auto";
+    heroAudioCache.set(hero.id, audio);
   });
 }
 
@@ -844,6 +899,10 @@ app.addEventListener("click", (event) => {
   }
 
   if (button.dataset.say) {
+    if (button.dataset.heroId) {
+      playHeroPreview(button.dataset.heroId);
+      return;
+    }
     say(button.dataset.say);
   }
 });
